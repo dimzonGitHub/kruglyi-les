@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex"><!-- убрать при запуске -->
-<title>Закупаем древесину: техсырьё, кругляк, пиловочник, дрова — Тверь, Торжок</title>
-<meta name="description" content="Закупаем любую древесину на постоянной основе: технологическое сырьё, балансы, круглый лес, пиловочник, дрова. Самовывоз или ваша доставка, приём ж/д вагонами в Торжке. Договор, оплата за каждую поставку.">
+<title>Закупаем древесину: техсырьё, кругляк, пиловочник, дрова — Тверь</title>
+<meta name="description" content="Закупаем любую древесину на постоянной основе: технологическое сырьё, балансы, круглый лес, пиловочник, дрова. Самовывоз или ваша доставка, приём ж/д вагонами в Твери. Договор, оплата за каждую поставку.">
 <link rel="canonical" href="https://dimzongithub.github.io/kruglyi-les/">
 <!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:title" content="Закупаем круглый лес и техсырьё — постоянные поставки, оплата за каждую партию">
-<meta property="og:description" content="Любые породы, самовывоз или ваша доставка, приём вагонами в Торжке. Оставьте заявку — свяжемся и назовём цену.">
+<meta property="og:description" content="Любые породы, самовывоз или ваша доставка, приём вагонами в Твери. Оставьте заявку — свяжемся и назовём цену.">
 <meta property="og:url" content="https://dimzongithub.github.io/kruglyi-les/">
 <meta property="og:site_name" content="Закупка круглого леса">
 <!-- <meta property="og:image" content="https://dimzongithub.github.io/kruglyi-les/og.jpg"> добавить, когда будет картинка 1200x630 -->
@@ -24,7 +24,7 @@
   "@type": "Service",
   "name": "Закупка круглого леса и технологического сырья",
   "serviceType": "Закупка древесины у заготовителей",
-  "description": "Постоянная закупка технологического сырья, балансов, круглого леса, пиловочника и дров. Приём ж/д вагонами в Торжке.",
+  "description": "Постоянная закупка технологического сырья, балансов, круглого леса, пиловочника и дров. Приём ж/д вагонами в Твери.",
   "areaServed": [
     {"@type": "AdministrativeArea", "name": "Тверская область"},
     {"@type": "AdministrativeArea", "name": "Новгородская область"},
@@ -47,7 +47,7 @@
    PICTURE штабель брёвен с торца в первом экране, ельник позади, торцы помечены сигнальной краской
    COLOUR ельник #12261c, светлая древесина #e9c483, сигнальная оранжевая краска #ff7a1a, белый лист
    TYPE   Oswald (маркировка, сжатый гротеск) + Golos Text (русский текстовый гротеск)
-   LAYOUT ноутбук: заголовок и кнопка слева, штабель справа до края; телефон: заголовок, штабель, кнопка */
+   LAYOUT ноутбук: заголовок слева, факты справа, фон с годичными кольцами; телефон: заголовок, кнопка, факты */
 :root{
   --spruce:#12261c; --spruce-2:#1c3a2a; --spruce-3:#2b5440;
   --wood:#e9c483; --bark:#5b3d26; --paint:#ff7a1a; --paint-2:#e8620a;
@@ -82,24 +82,29 @@ h3{font-size:22px;font-weight:500}
 .top .btn{min-height:44px;font-size:16px;padding:0 20px}
 
 /* первый экран */
-.hero{background:var(--spruce);color:var(--on-dark);padding-left:var(--gut);padding-right:0;overflow:hidden}
-.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px;align-items:end;max-width:none}
-.hero-text{padding-block:clamp(40px,6vw,96px) clamp(36px,5vw,72px);max-width:600px}
+.hero{position:relative;background:var(--spruce);color:var(--on-dark);padding-left:var(--gut);padding-right:var(--gut-r);overflow:hidden;isolation:isolate}
+.rings{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:.11;pointer-events:none}
+.hero .in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(24px,6vw,96px);align-items:end}
+.hero-text{padding-block:clamp(40px,6vw,88px) clamp(40px,5vw,72px);max-width:700px}
 .hero h1{font-size:clamp(40px,5.6vw,72px);line-height:1.02;margin-bottom:22px}
 .hero .sub{font-size:19px;color:var(--on-dark-2);margin:0 0 30px;max-width:520px}
-.facts{list-style:none;margin:34px 0 0;padding:20px 0 0;border-top:1px solid rgba(255,255,255,.16);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.facts b{display:block;font:600 26px/1.1 Oswald,"Arial Narrow",Arial,sans-serif;color:var(--wood);margin-bottom:4px}
+.facts{list-style:none;margin:0;padding:0 0 clamp(40px,5vw,72px);display:grid;gap:0}
+.facts li{padding:18px 0;border-top:1px solid rgba(255,255,255,.16)}
+.facts li:last-child{border-bottom:1px solid rgba(255,255,255,.16)}
+.facts b{display:block;font:600 30px/1.1 Oswald,"Arial Narrow",Arial,sans-serif;color:var(--wood);margin-bottom:4px}
 .facts span{font-size:14px;color:var(--on-dark-2);line-height:1.35;display:block}
-.pile{position:relative;align-self:stretch;min-height:460px}
-.pile svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 
 /* что покупаем */
-.buy{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,5vw,72px);align-items:start}
-.rows{border-top:2px solid var(--ink)}
-.row-i{display:grid;grid-template-columns:64px minmax(0,1fr) minmax(0,1.2fr);gap:20px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
-.row-i svg{width:64px;height:64px}
-.row-i h3{margin:0}
-.row-i p{margin:0;color:var(--muted);font-size:16px}
+.buy-band{padding-block:clamp(28px,4vw,52px)}
+.buy{display:block}
+.buy-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px 40px;flex-wrap:wrap;margin-bottom:14px}
+.buy-head h2{margin:0}
+.buy .lede{margin:0;max-width:640px;font-size:16px}
+.rows{border-top:2px solid var(--ink);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,56px)}
+.row-i{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.row-i svg{width:44px;height:44px;grid-row:span 2}
+.row-i h3{margin:0;font-size:20px}
+.row-i p{margin:0;color:var(--muted);font-size:15px;line-height:1.4}
 .note{margin-top:22px;font-size:16px;color:var(--muted)}
 
 /* как проходит сделка */
@@ -179,17 +184,14 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betwee
 @media (max-width:980px){
   .top nav a:not(.btn){display:none}
   .hero .in{grid-template-columns:minmax(0,1fr)}
-  .hero{padding-right:var(--gut-r)}
   .hero-text{padding-bottom:8px;max-width:680px}
-  .pile{min-height:300px;margin:0 calc(-1*var(--gut-r)) 0 calc(-1*var(--gut))}
   .hero .in{display:flex;flex-direction:column;gap:0}
   .hero-text{display:contents}
   .hero h1{order:1;padding-top:clamp(32px,6vw,56px)}
   .hero .sub{order:2}
   .hero .btn{order:3;align-self:flex-start}
-  .pile{order:4;margin-top:28px !important}
-  .facts{order:5;margin:0 0 36px;border-top:0}
-  .buy,.terms-grid,.form-grid,.faq-grid{grid-template-columns:minmax(0,1fr)}
+  .facts{order:5;margin:32px 0 0;padding-bottom:36px}
+  .terms-grid,.form-grid,.faq-grid{grid-template-columns:minmax(0,1fr)}
   .steps{grid-template-columns:minmax(0,1fr);gap:22px}
   .steps::before{left:22px;right:auto;top:22px;bottom:22px;width:3px;height:auto}
   .steps li{display:grid;grid-template-columns:47px minmax(0,1fr);gap:0 18px;padding:0}
@@ -201,12 +203,9 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betwee
   .sticky-cta{display:flex}
   footer{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
   .hero .sub{font-size:17px}
-  .facts{grid-template-columns:minmax(0,1fr);gap:12px}
-  .facts li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;align-items:baseline}
+  .facts li{padding:12px 0;display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;align-items:baseline}
   .facts b{font-size:22px;margin:0}
-  .pile{min-height:230px}
-  .row-i{grid-template-columns:48px minmax(0,1fr);gap:4px 16px;padding:18px 0}
-  .row-i svg{width:48px;height:48px;grid-row:span 2;align-self:start}
+  .rows{grid-template-columns:minmax(0,1fr)}
   .terms{grid-template-columns:minmax(0,1fr)}
   .two{grid-template-columns:minmax(0,1fr)}
   .sheet{padding:18px 14px}
@@ -248,35 +247,24 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betwee
 </header>
 
 <section class="hero">
+  <svg class="rings" viewBox="0 0 1440 640" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" focusable="false"><g fill="none" stroke="#e9c483" stroke-linecap="round"><ellipse cx="1042" cy="329" rx="22" ry="22" stroke-width="0.9" transform="rotate(-6 1040 330)"/><ellipse cx="1043" cy="328" rx="49" ry="47" stroke-width="0.9" transform="rotate(8 1040 330)"/><ellipse cx="1045" cy="327" rx="69" ry="65" stroke-width="0.9" transform="rotate(-1 1040 330)"/><ellipse cx="1046" cy="326" rx="93" ry="90" stroke-width="0.9" transform="rotate(-5 1040 330)"/><ellipse cx="1048" cy="325" rx="124" ry="115" stroke-width="1.6" transform="rotate(-7 1040 330)"/><ellipse cx="1050" cy="324" rx="144" ry="140" stroke-width="0.9" transform="rotate(-7 1040 330)"/><ellipse cx="1051" cy="323" rx="165" ry="156" stroke-width="0.9" transform="rotate(-5 1040 330)"/><ellipse cx="1053" cy="322" rx="193" ry="182" stroke-width="0.9" transform="rotate(-5 1040 330)"/><ellipse cx="1054" cy="321" rx="218" ry="200" stroke-width="0.9" transform="rotate(-6 1040 330)"/><ellipse cx="1056" cy="320" rx="242" ry="225" stroke-width="1.6" transform="rotate(5 1040 330)"/><ellipse cx="1058" cy="319" rx="265" ry="256" stroke-width="0.9" transform="rotate(3 1040 330)"/><ellipse cx="1059" cy="318" rx="292" ry="272" stroke-width="0.9" transform="rotate(-1 1040 330)"/><ellipse cx="1061" cy="317" rx="306" ry="289" stroke-width="0.9" transform="rotate(2 1040 330)"/><ellipse cx="1062" cy="316" rx="333" ry="327" stroke-width="0.9" transform="rotate(-5 1040 330)"/><ellipse cx="1064" cy="315" rx="353" ry="333" stroke-width="1.6" transform="rotate(7 1040 330)"/><ellipse cx="1066" cy="314" rx="394" ry="347" stroke-width="0.9" transform="rotate(2 1040 330)"/><ellipse cx="1067" cy="313" rx="403" ry="380" stroke-width="0.9" transform="rotate(6 1040 330)"/><ellipse cx="1069" cy="312" rx="419" ry="395" stroke-width="0.9" transform="rotate(-6 1040 330)"/><ellipse cx="1070" cy="311" rx="459" ry="429" stroke-width="0.9" transform="rotate(6 1040 330)"/><ellipse cx="1072" cy="310" rx="475" ry="453" stroke-width="1.6" transform="rotate(-8 1040 330)"/><ellipse cx="1074" cy="309" rx="502" ry="478" stroke-width="0.9" transform="rotate(7 1040 330)"/><ellipse cx="1075" cy="308" rx="534" ry="478" stroke-width="0.9" transform="rotate(-1 1040 330)"/><ellipse cx="1077" cy="307" rx="565" ry="515" stroke-width="0.9" transform="rotate(-3 1040 330)"/><ellipse cx="1078" cy="306" rx="577" ry="554" stroke-width="0.9" transform="rotate(5 1040 330)"/><ellipse cx="1080" cy="305" rx="594" ry="559" stroke-width="1.6" transform="rotate(3 1040 330)"/><ellipse cx="1082" cy="304" rx="621" ry="573" stroke-width="0.9" transform="rotate(-6 1040 330)"/><g stroke-width="0.8" stroke-dasharray="2 9" opacity=".7"><path d="M1040 330 L194 22" /><path d="M1040 330 L703 -504" /><path d="M1040 330 L1556 -407" /><path d="M1040 330 L1920 517" /><path d="M1040 330 L1435 1139" /><path d="M1040 330 L617 1125" /></g><circle cx="150" cy="560" r="20" stroke-width="0.9"/><circle cx="150" cy="560" r="39" stroke-width="0.9"/><circle cx="150" cy="560" r="58" stroke-width="0.9"/><circle cx="150" cy="560" r="77" stroke-width="0.9"/><circle cx="150" cy="560" r="96" stroke-width="0.9"/><circle cx="150" cy="560" r="115" stroke-width="0.9"/><circle cx="150" cy="560" r="134" stroke-width="0.9"/><circle cx="150" cy="560" r="153" stroke-width="0.9"/><circle cx="150" cy="560" r="172" stroke-width="0.9"/></g></svg>
   <div class="in">
     <div class="hero-text">
       <h1>Купим ваш лес. Любой породы и сорта</h1>
       <p class="sub">Техсырьё, балансы, кругляк, пиловочник, дрова. Заберём сами или примем вашу доставку. Договор, учёт в точкованных кубах, оплата за каждую поставку.</p>
       <a class="btn" href="#zayavka">Оставить заявку</a>
-      <ul class="facts">
-        <li><b>От 1 машины</b><span>берём и разовые партии, и постоянный объём</span></li>
-        <li><b>Торжок</b><span>принимаем ж/д вагоны, Тверская и соседние области</span></li>
-        <li><b>1 день</b><span>перезвоним и назовём цену с места и с доставкой</span></li>
-      </ul>
     </div>
-    <div class="pile" aria-hidden="true">
-      <svg id="pileSvg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMax slice">
-        <defs>
-          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12261c"/><stop offset="1" stop-color="#1d3d2c"/></linearGradient>
-        </defs>
-        <rect width="640" height="460" fill="url(#sky)"/>
-        <g id="trees"></g>
-        <rect y="420" width="640" height="40" fill="#0c1b13"/>
-        <ellipse cx="330" cy="424" rx="300" ry="10" fill="#08140e"/>
-        <g id="logs"></g>
-      </svg>
-    </div>
+    <ul class="facts">
+      <li><b>От 1 машины</b><span>берём и разовые партии, и постоянный объём</span></li>
+      <li><b>Тверь</b><span>принимаем ж/д вагоны, Тверская и соседние области</span></li>
+      <li><b>1 день</b><span>перезвоним и назовём цену с места и с доставкой</span></li>
+    </ul>
   </div>
 </section>
 
-<section class="band" id="berem">
+<section class="band buy-band" id="berem">
   <div class="in buy">
-    <div>
+    <div class="buy-head">
       <h2>Что покупаем</h2>
       <p class="lede">Все породы: берёза, осина, ольха, ель, сосна. Если вашего сорта нет в списке, всё равно пишите: рассмотрим.</p>
     </div>
@@ -315,7 +303,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betwee
       <li><span class="dot">1</span><div><h3>Заявка</h3><p>Оставляете её на сайте: что, где лежит, сколько.</p></div></li>
       <li><span class="dot">2</span><div><h3>Цена</h3><p>Перезваниваем в течение рабочего дня, уточняем сорт и называем цену.</p></div></li>
       <li><span class="dot">3</span><div><h3>Договор</h3><p>Подписываем договор поставки на ваш объём.</p></div></li>
-      <li><span class="dot">4</span><div><h3>Вывоз и приёмка</h3><p>Забираем лесовозом с площадки или принимаем вашу машину и вагоны в Торжке.</p></div></li>
+      <li><span class="dot">4</span><div><h3>Вывоз и приёмка</h3><p>Забираем лесовозом с площадки или принимаем вашу машину и вагоны в Твери.</p></div></li>
       <li><span class="dot">5</span><div><h3>Оплата</h3><p>Платим за каждую поставку по ведомости приёмки.</p></div></li>
     </ol>
   </div>
@@ -330,7 +318,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betwee
         <li><b>Точкованные кубы</b><span>Объём считаем по ведомости, копию получаете вы.</span></li>
         <li><b>Оплата за каждую поставку</b><span>Без накопления долга за месяц.</span></li>
         <li><b>Самовывоз или ваша доставка</b><span>Цену называем для обоих вариантов.</span></li>
-        <li><b>Ж/д вагоны</b><span>Принимаем вагонами в Торжке.</span></li>
+        <li><b>Ж/д вагоны</b><span>Принимаем вагонами в Твери.</span></li>
         <li><b>Постоянный объём</b><span>Особые условия от 3000 м³ в месяц.</span></li>
       </ul>
     </div>
@@ -438,53 +426,6 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betwee
 
 <div class="sticky-cta"><a class="btn" href="#zayavka">Оставить заявку</a></div>
 
-<script>
-{ // штабель брёвен в первом экране; ошибка здесь не ломает форму
-  try {
-    const NS = 'http://www.w3.org/2000/svg';
-    let s = 7;
-    const rnd = () => (s = s * 16807 % 2147483647) / 2147483647;
-    const trees = document.getElementById('trees');
-    const logs = document.getElementById('logs');
-    const tree = (x, base, h, fill) => {
-      const w = h * 0.36;
-      let d = '';
-      for (let k = 0; k < 4; k++) {
-        const top = base - h + k * h * 0.2, bot = base - h * 0.15 * (3 - k) * 0.6;
-        const ww = w * (0.45 + k * 0.2);
-        d += `M${x} ${top} L${x + ww} ${bot} L${x - ww} ${bot} Z `;
-      }
-      const p = document.createElementNS(NS, 'path');
-      p.setAttribute('d', d); p.setAttribute('fill', fill);
-      trees.appendChild(p);
-    };
-    for (let x = -10; x < 660; x += 34 + rnd() * 20) tree(x, 330, 150 + rnd() * 70, '#1f4331');
-    for (let x = 6; x < 660; x += 44 + rnd() * 26) tree(x, 425, 190 + rnd() * 90, '#17352a');
-    const r = 31, base = 420, cx = 330;
-    for (let i = 0; i < 5; i++) {
-      const n = 9 - i;
-      for (let j = 0; j < n; j++) {
-        const rr = r * (0.86 + rnd() * 0.14);
-        const x = cx - (n - 1) * r + j * 2 * r + (rnd() - 0.5) * 4;
-        const y = base - r - i * r * 1.72;
-        const u = document.createElementNS(NS, 'use');
-        u.setAttribute('href', '#log');
-        u.setAttribute('x', x - rr); u.setAttribute('y', y - rr);
-        u.setAttribute('width', rr * 2); u.setAttribute('height', rr * 2);
-        u.setAttribute('transform', `rotate(${Math.round(rnd() * 360)} ${x} ${y})`);
-        logs.appendChild(u);
-        if (rnd() < 0.22) {
-          const m = document.createElementNS(NS, 'path');
-          const a = rr * 0.5;
-          m.setAttribute('d', `M${x - a} ${y + a} L${x + a} ${y - a}`);
-          m.setAttribute('stroke', '#ff7a1a'); m.setAttribute('stroke-width', 6); m.setAttribute('stroke-linecap', 'round');
-          logs.appendChild(m);
-        }
-      }
-    }
-  } catch (e) {}
-}
-</script>
 <script>
   // === НАСТРОЙКА: адрес веб-приложения Google Apps Script (Развернуть → Веб-приложение) ===
   const ENDPOINT = "PASTE_APPS_SCRIPT_URL_HERE";
