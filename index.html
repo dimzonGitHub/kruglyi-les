@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><!-- убрать при запуске -->
+<title>Закупаем древесину: техсырьё, кругляк, пиловочник, дрова — Тверь, Торжок</title>
+<meta name="description" content="Закупаем любую древесину на постоянной основе: технологическое сырьё, балансы, круглый лес, пиловочник, дрова. Самовывоз или ваша доставка, приём ж/д вагонами в Торжке. Договор, оплата за каждую поставку.">
+<style>
+  :root{
+    --bg:#f6f3ec; --card:#fffdf8; --ink:#1f2a1f; --muted:#5d6b5a; --line:#e2dccd;
+    --green:#2f5d34; --green-2:#3f7a45; --accent:#c8862a; --ok:#2f7a3e; --err:#a33a2a;
+    --r:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+  a{color:var(--green)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header.top{position:sticky;top:0;z-index:5;background:rgba(246,243,236,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+  .logo{font-weight:800;letter-spacing:.2px;display:flex;align-items:center;gap:8px}
+  .logo svg{flex:none}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:14px 22px;font-weight:700;font-size:16px;cursor:pointer;text-decoration:none;transition:transform .08s ease, background .2s}
+  .btn:active{transform:translateY(1px)}
+  .btn-main{background:var(--accent);color:#fff}
+  .btn-main:hover{background:#b3761f}
+  .btn-ghost{background:transparent;color:var(--green);border:2px solid var(--green)}
+  .btn-sm{padding:9px 16px;font-size:15px}
+
+  .hero{padding:56px 0 40px;background:linear-gradient(160deg,#2f5d34 0%,#244a29 60%,#1c3a20 100%);color:#f3f1e8}
+  .hero h1{font-size:clamp(30px,5vw,48px);line-height:1.12;margin:0 0 16px}
+  .hero p.lead{font-size:clamp(17px,2.2vw,20px);max-width:640px;color:#dfe6d8;margin:0 0 26px}
+  .hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .hero .btn-ghost{color:#f3f1e8;border-color:#cfd9c7}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 0;padding:0;list-style:none}
+  .chips li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:6px 12px;border-radius:999px;font-size:15px}
+
+  section{padding:52px 0}
+  h2{font-size:clamp(24px,3.4vw,32px);margin:0 0 22px;line-height:1.2}
+  .grid{display:grid;gap:16px}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+  .card h3{margin:0 0 6px;font-size:19px}
+  .card p{margin:0;color:var(--muted)}
+  .num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--green);color:#fff;font-weight:800;margin-bottom:10px}
+
+  .terms{list-style:none;padding:0;margin:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .terms li{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px 16px 48px;position:relative}
+  .terms li::before{content:"✓";position:absolute;left:16px;top:15px;width:22px;height:22px;border-radius:50%;background:var(--green-2);color:#fff;font-size:13px;font-weight:800;display:grid;place-items:center}
+
+  .form-sec{background:#ebe6da}
+  .form-box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;max-width:720px;margin:0 auto;box-shadow:0 10px 30px rgba(40,50,30,.06)}
+  .form-box h2{margin-bottom:6px}
+  .form-box .sub{color:var(--muted);margin:0 0 20px}
+  .row{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+  @media (max-width:640px){.row{grid-template-columns:1fr}}
+  label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+  .opt{font-weight:400;color:var(--muted)}
+  input[type=text],input[type=tel],input[type=number],select,textarea{width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--green-2);box-shadow:0 0 0 3px rgba(63,122,69,.15)}
+  textarea{min-height:90px;resize:vertical}
+  .field{margin-bottom:14px}
+  fieldset{border:0;padding:0;margin:0 0 14px}
+  legend{font-weight:600;font-size:15px;margin-bottom:8px;padding:0}
+  .checks{display:flex;flex-wrap:wrap;gap:8px}
+  .checks label{font-weight:500;margin:0;display:inline-flex;align-items:center;gap:6px;background:#f3efe5;border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer}
+  .checks input{accent-color:var(--green)}
+  .checks label:has(input:checked){border-color:var(--green-2);background:#e4eedf}
+  .consent{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--muted);margin:6px 0 18px}
+  .consent input{margin-top:4px;accent-color:var(--green)}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+  #formMsg{margin-top:14px;font-weight:600}
+  #formMsg.ok{color:var(--ok)} #formMsg.err{color:var(--err)}
+  .form-box .btn-main{width:100%;font-size:17px;padding:16px}
+  .form-box .btn-main[disabled]{opacity:.6;cursor:wait}
+
+  .messengers{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:18px}
+  .m-btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;color:#fff;text-decoration:none;font-weight:700}
+  .m-tg{background:#2a8bc9} .m-wa{background:#2aa557} .m-ph{background:var(--green)}
+
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+  summary{font-weight:700;cursor:pointer}
+  details p{margin:10px 0 0;color:var(--muted)}
+
+  footer{padding:30px 0 90px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+  .sticky-cta{position:fixed;left:12px;right:12px;bottom:12px;z-index:6;display:none}
+  @media (max-width:640px){.sticky-cta{display:flex} .top .btn{display:none}}
+  .sticky-cta .btn{flex:1;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="logo">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#c8862a"/><circle cx="16" cy="16" r="10.5" fill="none" stroke="#fff" stroke-width="1.6" opacity=".8"/><circle cx="16" cy="16" r="6" fill="none" stroke="#fff" stroke-width="1.6" opacity=".8"/><circle cx="16" cy="16" r="2" fill="#fff"/></svg>
+      Закупка леса
+    </div>
+    <a class="btn btn-main btn-sm" href="#zayavka">Оставить заявку</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Закупаем древесину на постоянной основе</h1>
+    <p class="lead">Техсырьё, балансы, кругляк, пиловочник, дрова — берём все породы и сорта. Заберём сами или примем вашу доставку. Работаем по договору, платим за каждую поставку.</p>
+    <div class="cta">
+      <a class="btn btn-main" href="#zayavka">Предложить древесину</a>
+      <a class="btn btn-ghost" href="#usloviya">Условия</a>
+    </div>
+    <ul class="chips">
+      <li>Тверская область и соседние регионы</li>
+      <li>Приём ж/д вагонами в Торжке</li>
+      <li>Объёмы от одной машины</li>
+    </ul>
+  </div>
+</section>
+
+<section id="berem">
+  <div class="wrap">
+    <h2>Что покупаем</h2>
+    <div class="grid g3">
+      <div class="card"><h3>Технологическое сырьё</h3><p>Балансы, дровяное долготьё, тонкомер, низкосортная древесина. Все породы: берёза, осина, ольха, хвоя.</p></div>
+      <div class="card"><h3>Круглый лес</h3><p>Пиловочник хвойный и лиственный, фанерный кряж, строительное бревно.</p></div>
+      <div class="card"><h3>Дрова и прочее</h3><p>Дрова колотые и долготьём, горбыль, лес после расчистки просек, трасс и участков.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="usloviya" style="padding-top:0">
+  <div class="wrap">
+    <h2>Условия</h2>
+    <ul class="terms">
+      <li><b>Договор</b> и прозрачный учёт объёма в точкованных кубах.</li>
+      <li><b>Оплата за каждую поставку</b> по ведомости приёмки.</li>
+      <li><b>Самовывоз</b> нашими лесовозами с вашей площадки или ваша доставка.</li>
+      <li><b>Ж/д отгрузка</b>: принимаем вагоны в Торжке.</li>
+      <li><b>Постоянный объём</b> — особые условия от 3000 м³ в месяц.</li>
+      <li><b>Цену называем сразу</b> после заявки — с места и с доставкой.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="kak">
+  <div class="wrap">
+    <h2>Как работаем</h2>
+    <div class="grid g3">
+      <div class="card"><span class="num">1</span><h3>Заявка</h3><p>Оставляете заявку на сайте или пишете в мессенджер.</p></div>
+      <div class="card"><span class="num">2</span><h3>Цена и условия</h3><p>Перезваниваем, уточняем породу, сорт, объём, место — называем цену.</p></div>
+      <div class="card"><span class="num">3</span><h3>Договор и поставки</h3><p>Подписываем договор, вывозим или принимаем лес, платим за каждую поставку.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="form-sec" id="zayavka">
+  <div class="wrap">
+    <form class="form-box" id="leadForm" novalidate>
+      <h2>Предложите древесину</h2>
+      <p class="sub">Заполните, что знаете, — остальное уточним по телефону. Ответим в течение рабочего дня.</p>
+
+      <div class="row">
+        <div class="field"><label for="name">Как к вам обращаться</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="phone">Телефон</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 9__ ___-__-__" required></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="company">Компания <span class="opt">(если есть)</span></label><input id="company" name="company" type="text" autocomplete="organization"></div>
+        <div class="field"><label for="inn">ИНН <span class="opt">(для договора)</span></label><input id="inn" name="inn" type="text" inputmode="numeric" maxlength="12"></div>
+      </div>
+      <div class="field"><label for="region">Где лежит лес — область, район</label><input id="region" name="region" type="text" placeholder="Например: Тверская обл., Андреапольский р-н" required></div>
+
+      <fieldset>
+        <legend>Что предлагаете</legend>
+        <div class="checks">
+          <label><input type="checkbox" name="wood" value="Техсырьё / балансы"> Техсырьё / балансы</label>
+          <label><input type="checkbox" name="wood" value="Пиловочник"> Пиловочник</label>
+          <label><input type="checkbox" name="wood" value="Фанкряж"> Фанкряж</label>
+          <label><input type="checkbox" name="wood" value="Дрова"> Дрова</label>
+          <label><input type="checkbox" name="wood" value="Другое"> Другое</label>
+        </div>
+      </fieldset>
+
+      <div class="row">
+        <div class="field"><label for="species">Породы</label><input id="species" name="species" type="text" placeholder="берёза, осина, ель..."></div>
+        <div class="field"><label for="volume">Объём, м³ в месяц</label><input id="volume" name="volume" type="number" min="0" step="10" inputmode="numeric"></div>
+      </div>
+      <div class="field">
+        <label for="delivery">Доставка</label>
+        <select id="delivery" name="delivery">
+          <option value="">— выберите —</option>
+          <option>Нужен самовывоз</option>
+          <option>Есть своя доставка</option>
+          <option>Можем отгрузить ж/д вагонами</option>
+          <option>Пока не знаю</option>
+        </select>
+      </div>
+      <div class="field"><label for="comment">Комментарий <span class="opt">(длина, диаметр, ваша цена)</span></label><textarea id="comment" name="comment"></textarea></div>
+
+      <div class="hp" aria-hidden="true"><label>Не заполняйте <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+      <label class="consent"><input type="checkbox" id="consent" required> <span>Согласен на обработку персональных данных для ответа на заявку — <a href="privacy.html" target="_blank">политика</a>.</span></label>
+
+      <button class="btn btn-main" type="submit" id="submitBtn">Отправить заявку</button>
+      <div id="formMsg" role="status" aria-live="polite"></div>
+
+      <div class="messengers">
+        <a class="m-btn m-tg" href="https://t.me/USERNAME" target="_blank" rel="noopener">Написать в Telegram</a>
+        <a class="m-btn m-wa" href="https://wa.me/79000000000" target="_blank" rel="noopener">WhatsApp</a>
+        <!-- <a class="m-btn m-ph" href="tel:+79000000000">Позвонить</a> -->
+      </div>
+    </form>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap" style="max-width:760px">
+    <h2>Вопросы</h2>
+    <details><summary>Какой минимальный объём?</summary><p>Работаем от одной машины. Для постоянного объёма от 3000 м³ в месяц — отдельные условия.</p></details>
+    <details><summary>Как считаете кубы?</summary><p>В точкованных кубах, по ведомости приёмки. Ведомость получаете по каждой поставке.</p></details>
+    <details><summary>Когда оплата?</summary><p>По договору, за каждую поставку после приёмки.</p></details>
+    <details><summary>Берёте лес после расчистки трасс, ЛЭП, полей?</summary><p>Да, рассматриваем любую древесину. Опишите в заявке, что и где лежит.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    © <span id="y"></span> Закупка леса · <a href="privacy.html">Политика обработки персональных данных</a>
+  </div>
+</footer>
+
+<div class="sticky-cta"><a class="btn btn-main" href="#zayavka">Оставить заявку</a></div>
+
+<script>
+  // === НАСТРОЙКА: адрес веб-приложения Google Apps Script (Развернуть → Веб-приложение) ===
+  const ENDPOINT = "PASTE_APPS_SCRIPT_URL_HERE";
+
+  document.getElementById('y').textContent = new Date().getFullYear();
+
+  // источник заявки: ?src=avito / ?utm_source=... — сохраняем на визит
+  const qs = new URLSearchParams(location.search);
+  const src = qs.get('src') || qs.get('utm_source');
+  if (src) sessionStorage.setItem('lead_src', src);
+
+  const form = document.getElementById('leadForm');
+  const msg = document.getElementById('formMsg');
+  const btn = document.getElementById('submitBtn');
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    msg.className = ''; msg.textContent = '';
+    const fd = new FormData(form);
+    if (fd.get('website')) return; // бот
+    const phone = (fd.get('phone') || '').replace(/[^\d+]/g, '');
+    if (!fd.get('name')?.trim() || phone.replace(/\D/g,'').length < 10 || !fd.get('region')?.trim()) {
+      msg.className = 'err'; msg.textContent = 'Заполните имя, телефон и где лежит лес.'; return;
+    }
+    if (!document.getElementById('consent').checked) {
+      msg.className = 'err'; msg.textContent = 'Нужно согласие на обработку данных.'; return;
+    }
+    const data = {
+      name: fd.get('name').trim(), phone, company: fd.get('company') || '', inn: fd.get('inn') || '',
+      region: fd.get('region').trim(), wood: fd.getAll('wood').join(', '), species: fd.get('species') || '',
+      volume: fd.get('volume') || '', delivery: fd.get('delivery') || '', comment: fd.get('comment') || '',
+      source: sessionStorage.getItem('lead_src') || document.referrer || 'прямой заход',
+      page: location.href
+    };
+    if (!ENDPOINT.startsWith('https://')) {
+      msg.className = 'err'; msg.textContent = 'Форма скоро заработает. Пока напишите нам в Telegram или WhatsApp ниже.'; return;
+    }
+    btn.disabled = true; btn.textContent = 'Отправляем...';
+    try {
+      // text/plain — без CORS-preflight, Apps Script принимает
+      await fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', headers: {'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(data) });
+      form.reset();
+      msg.className = 'ok'; msg.textContent = 'Заявка отправлена. Свяжемся с вами в течение рабочего дня.';
+      if (window.ym && window.YM_ID) ym(window.YM_ID, 'reachGoal', 'lead');
+    } catch (err) {
+      msg.className = 'err'; msg.textContent = 'Не отправилось. Напишите нам в Telegram или WhatsApp ниже.';
+    } finally {
+      btn.disabled = false; btn.textContent = 'Отправить заявку';
+    }
+  });
+</script>
+<!-- Яндекс Метрика: вставить счётчик сюда и задать window.YM_ID -->
+</body>
+</html>
