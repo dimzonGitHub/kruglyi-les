@@ -1,0 +1,6 @@
+# ВАЖНО: GitHub Pages проектного сайта отдаёт этот файл по /kruglyi-les/robots.txt,
+# а роботы читают только корень хоста. Файл — для порядка и своего домена в будущем.
+# Закрытие от индексации сейчас делает <meta name="robots" content="noindex"> в index.html.
+User-agent: *
+Allow: /
+Sitemap: https://dimzongithub.github.io/kruglyi-les/sitemap.xml
