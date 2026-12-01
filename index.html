@@ -182,7 +182,13 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betwee
   .hero{padding-right:var(--gut-r)}
   .hero-text{padding-bottom:8px;max-width:680px}
   .pile{min-height:300px;margin:0 calc(-1*var(--gut-r)) 0 calc(-1*var(--gut))}
-  .facts{grid-column:1}
+  .hero .in{display:flex;flex-direction:column;gap:0}
+  .hero-text{display:contents}
+  .hero h1{order:1;padding-top:clamp(32px,6vw,56px)}
+  .hero .sub{order:2}
+  .hero .btn{order:3;align-self:flex-start}
+  .pile{order:4;margin-top:28px !important}
+  .facts{order:5;margin:0 0 36px;border-top:0}
   .buy,.terms-grid,.form-grid,.faq-grid{grid-template-columns:minmax(0,1fr)}
   .steps{grid-template-columns:minmax(0,1fr);gap:22px}
   .steps::before{left:22px;right:auto;top:22px;bottom:22px;width:3px;height:auto}
